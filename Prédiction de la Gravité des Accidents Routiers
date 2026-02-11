@@ -1,1 +1,22 @@
+Projet : Analyse et modélisation de la gravité des accidents routiers
 
+1- Description
+
+Ce projet analyse un jeu de données public massif sur les accidents routiers (6M+ lignes) pour identifier les facteurs influençant la gravité des accidents et poser les bases d’un modèle prédictif.
+
+2- Objectifs
+
+Identifier les facteurs clés impactant la gravité.
+
+Construire un modèle Random Forest prédictif.
+
+Fournir des dashboards interactifs pour soutenir la décision.
+
+3- Outils et langages
+
+
+Python : Gestion des données : nettoyage, normalisation, préparation des variables
+
+Modélisation : Random Forest
+
+Visualisation : Power BI
