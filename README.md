@@ -61,12 +61,43 @@ Travaux réalisés :
 - performance équipes/managers 
 
 5-  Aperçu du dashboard
+
+🌍 Vue globale
+
+Cette section fournit une synthèse des KPI principaux :
+
+- chiffre d’affaires total
+- 
+- tendances générales
+- 
+- indicateurs clés de performance
   
-![Vue globale](screenshots/dashboard1.png)
+![Vue globale](images/vue_globale.png)
 
-![Analyse des revenus](screenshots/dashboard2.png)
+💰 Analyse des revenus
 
-![Performance équipes](screenshots/dashboard2.png)
+Cette partie explore :
+
+- l’évolution temporelle des revenus
+
+- les segments les plus performants
+  
+- les variations importantes
+
+![Analyse des revenus](images/analyse_revenus.png)
+
+👥 Performance des équipes
+
+Cette vue permet de comparer :
+
+- les résultats par équipe
+  
+- les contributions individuelles ou collectives
+  
+- les axes d’amélioration
+
+![Performance équipes](images/performance_equipes.png)
+
 
 6- Insights clés
 
@@ -89,5 +120,7 @@ Ce projet illustre ma capacité à :
 - produire des dashboards orientés décision
 
 - communiquer des insights opérationnels
+
+ 📌 Blandine Mahikiwè AGOMA - Projet Portfolio Data
   
 
