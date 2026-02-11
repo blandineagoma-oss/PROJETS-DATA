@@ -61,12 +61,16 @@ Call Abandoned : L'appel a été abandonné
 
 - Aperçu du dashboard
 
-![Vue 1](screenshots/dashboard1.png)
+Vue globale
 
-![Vue 2](screenshots/dashboard2.png)
+![Vue globale](screenshots/dashboard1.png)
 
-![Vue 3](screenshots/dashboard3.png)
+ Analyse des revenus
+ 
+![Revenus](screenshots/dashboard2.png)
 
+ Performance équipes
+![Performance](screenshots/dashboard3.png)
 
 
 
