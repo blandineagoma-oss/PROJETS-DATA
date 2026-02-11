@@ -62,6 +62,7 @@ Travaux réalisés :
 
 5-  Aperçu du dashboard
 
+
 🌍 Vue globale
 
 Cette section fournit une synthèse des KPI principaux :
@@ -74,6 +75,7 @@ Cette section fournit une synthèse des KPI principaux :
   
 ![Vue globale](images/vue_globale.png)
 
+
 💰 Analyse des revenus
 
 Cette partie explore :
@@ -85,6 +87,7 @@ Cette partie explore :
 - les variations importantes
 
 ![Analyse des revenus](images/analyse_revenus.png)
+
 
 👥 Performance des équipes
 
