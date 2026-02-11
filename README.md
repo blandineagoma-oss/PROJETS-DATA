@@ -64,15 +64,15 @@ Travaux réalisés :
 
 - Vue globale
 
-!![Vue globale](screenshots/dashboard1.png)
+(screenshots/dashboard1.png)
 
 - Analyse des revenus
 
-![Revenus](screenshots/dashboard2.png)
+(screenshots/dashboard2.png)
 
 - Performance équipes
 
-![Performance](screenshots/dashboard3.png)
+(screenshots/dashboard3.png)
 
 6- Insights clés
 
