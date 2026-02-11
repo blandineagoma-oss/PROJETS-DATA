@@ -61,16 +61,10 @@ Travaux réalisés :
 - performance équipes/managers 
 
 5-  Aperçu du dashboard
-
-- Vue globale
   
 ![Vue globale](screenshots/dashboard1.png)
 
-- Analyse des revenus
-
 ![Analyse des revenus](screenshots/dashboard2.png)
-
-- Performance équipes
 
 ![Performance équipes](screenshots/dashboard2.png)
 
