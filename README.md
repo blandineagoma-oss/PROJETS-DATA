@@ -63,16 +63,16 @@ Travaux réalisés :
 5-  Aperçu du dashboard
 
 - Vue globale
-
-(screenshots/dashboard1.png)
+  
+![Vue globale](screenshots/dashboard1.png)
 
 - Analyse des revenus
 
-(screenshots/dashboard2.png)
+![Analyse des revenus](screenshots/dashboard2.png)
 
 - Performance équipes
 
-(screenshots/dashboard3.png)
+![Performance équipes](screenshots/dashboard2.png)
 
 6- Insights clés
 
