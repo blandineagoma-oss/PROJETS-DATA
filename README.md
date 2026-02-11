@@ -1,74 +1,99 @@
-# CALL CENTER ANALYSIS REPORT (2018-2021)
+
+
+Analyse de performance d’un centre d’appels – Power BI
 
 1- Objectif du projet 
 
-Exploration, nettoyage et modélisation d’un jeu de données réelles anonymisées d’un centre d’appels 
+Analyser un dataset opérationnel anonymisé (2018–2021) afin d’évaluer :
 
-2- Description des différentes tables 
+- la performance du service client
 
-Table 1 : Call Charges
+- la conformité SLA
 
-Call Charges 2018 (Min) : Année 2018 - Prix de l'appel par minute (en dollar)
+- les revenus par activité
 
-Call Charges 2019 (Min) : Année 2019 - Prix de l'appel par minute (en dollar)
+- la performance des équipes
 
-Call Charges 2020 (Min) : Année 2020 - Prix de l'appel par minute (en dollar)
+L’objectif est de transformer des données brutes en insights actionnables pour le pilotage opérationnel et managérial.
 
+2- Dataset
 
-Table 2: Employees
+Le projet repose sur 3 tables :
 
-EmployeeID : Identifiant unique de l'employé
+Table 1 : Call Charges (tarification des appels)
 
-EmployeeName : Nom de l'employé
+Table 2: Employees (informations employés & managers)
 
-Site : Nom/localisation du bureau
+Table 3: Call type (données d’appels - durée, temps d’attente, type- )
 
-ManagerName : Manager de l'employé
+Travaux réalisés :
 
-
-Table 3: Call type
-
-CallTypeID : Identifiant unique du type d'appel
-
-CallTypeDesc : Description du type d'appel
-
-Call Data (2018-2021)
-
-CallTimestamp : Date et heure de l'appel
-
-Call Type : Type d'appel
-CallDuration : Durée de l'appel (en secondes)
-WaitTime : Temps d'attente avant que l'appel soit pris (en secondes)
-Call Abandoned : L'appel a été abandonné
-
-3- KPIs analysés
-
-- Nombre d'appels total à différents niveaux
+- nettoyage des données (erreurs / outliers)
   
-- Taux d'appel Within SLA ou Outside SLA par secteur
+- transformation métier
   
-- Temps d'appel moyen
+- création d’un indicateur SLA
   
-- Revenu total des appels
-  
-- Revenu d'appels par secteur et par équipe
-  
-- Performance individuelle
-  
-- Temps d'attente par équipe/employé
+- modélisation relationnelle
 
-4- Modélisation et visualisation des données
+ 3- Méthodologie
 
-- Aperçu du dashboard
+- Data cleaning & préparation
+
+- création de variables dérivées (SLA compliance)
+
+- modélisation Power BI
+
+- construction de KPIs
+
+- design de dashboards interactifs
+
+4- KPIs principaux :
+
+- volume d’appels
+
+- taux SLA
+
+- durée moyenne
+
+- revenus par segment
+
+- performance équipes/managers 
+
+5-  Aperçu du dashboard
+
+- Vue globale
 
 ![Vue globale](screenshots/dashboard1.png)
 
+- Analyse des revenus
+
 ![Revenus](screenshots/dashboard2.png)
+
+- Performance équipes
 
 ![Performance](screenshots/dashboard3.png)
 
+6- Insights clés
 
+- identification des périodes de surcharge
 
-  
+- écarts de performance SLA par équipe
+
+- contribution des types d’appels aux revenus
+
+- axes d’amélioration opérationnelle
+
+ 7- Valeur ajoutée
+
+Ce projet illustre ma capacité à :
+
+- structurer des données complexes
+
+- traduire des besoins métier en indicateurs
+
+- produire des dashboards orientés décision
+
+- communiquer des insights opérationnels
   
 
