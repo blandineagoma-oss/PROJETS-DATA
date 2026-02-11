@@ -60,16 +60,12 @@ Call Abandoned : L'appel a été abandonné
 4- Modélisation et visualisation des données
 
 - Aperçu du dashboard
-  
- Vue globale
-![Vue globale](screenshots/dashboard1.png)
 
- Analyse des revenus
-![Revenus](screenshots/dashboard2.png)
+![Vue 1](screenshots/dashboard1.png)
 
-Performance équipes
-![Performance](screenshots/dashboard3.png)
+![Vue 2](screenshots/dashboard2.png)
 
+![Vue 3](screenshots/dashboard3.png)
 
 
 
