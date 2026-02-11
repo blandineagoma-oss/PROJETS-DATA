@@ -67,9 +67,9 @@ Travaux réalisés :
 Cette section fournit une synthèse des KPI principaux :
 
 - chiffre d’affaires total
-- 
+
 - tendances générales
-- 
+
 - indicateurs clés de performance
   
 ![Vue globale](images/vue_globale.png)
