@@ -64,7 +64,7 @@ Travaux réalisés :
 
 - Vue globale
 
-![Vue globale](screenshots/dashboard1.png)
+!![Vue globale](screenshots/dashboard1.png)
 
 - Analyse des revenus
 
