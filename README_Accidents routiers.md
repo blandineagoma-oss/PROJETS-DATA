@@ -46,7 +46,6 @@ Modélisation prédictive
 - Précision du modèle Random Forest
 
 
-
 5- Aperçu — Notebook & Dashboard Power BI
 
 Notebook Python
