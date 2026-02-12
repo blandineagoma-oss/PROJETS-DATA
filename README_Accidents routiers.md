@@ -67,7 +67,6 @@ Dashboard Power BI
 
 - Exploration dynamique par gravité, type d'usagers et profil du conducteur
 
-  
   ![Usagers et profil conducteur](usagers_profil_conducteur.png)
 
 - Exploration interactive des accidents selon les facteurs environnementaux
