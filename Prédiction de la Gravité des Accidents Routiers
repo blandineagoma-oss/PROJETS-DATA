@@ -1,22 +1,89 @@
-Projet : Analyse et modélisation de la gravité des accidents routiers
+Prédiction de la Gravité des Accidents Routiers
 
 1- Description
 
-Ce projet analyse un jeu de données public massif sur les accidents routiers (6M+ lignes) pour identifier les facteurs influençant la gravité des accidents et poser les bases d’un modèle prédictif.
+Analyse d’un jeu de données public massif pour identifier les facteurs influençant la gravité des accidents et construire un modèle prédictif performant.
 
-2- Objectifs
+2- Objectif du projet
 
-Identifier les facteurs clés impactant la gravité.
+Chaque année, des milliers d’accidents surviennent sur les routes françaises, avec des conséquences humaines et matérielles parfois graves. 
 
-Construire un modèle Random Forest prédictif.
+Malgré les efforts de prévention, certains facteurs (conditions météorologiques, qualité des infrastructures, comportements au volant) restent difficiles à anticiper.
 
-Fournir des dashboards interactifs pour soutenir la décision.
+Ce projet s’inscrit dans une démarche d’analyse et de valorisation des données d’accidents routiers en France, à partir d’un jeu de données massif et riche contenant :
 
-3- Outils et langages
+- Caractéristiques des accidents
+
+- Conditions des lieux
+
+- Profils des usagers
+
+- Informations sur les véhicules impliqués
+
+Objectifs principaux
+
+- Donner du sens aux données brutes en les transformant en visualisations claires et indicateurs interprétables.
+
+- Identifier les facteurs clés influençant la gravité des accidents.
+
+- Cartographier les zones sensibles pour détecter des clusters d’accidents graves.
+
+- Permettre l’exploration interactive des données selon région, année, gravité ou conditions de conduite.
+
+- Poser les bases d’un modèle prédictif pouvant guider la prévention et les politiques publiques en matière de sécurité routière.
+
+3- Dataset & Exploration
+
+Le projet suit une approche analytique structurée et reproductible :
+
+Nettoyage et préparation des données
+
+- Gestion des valeurs manquantes
+
+- Normalisation des variables
+
+- Fusion des fichiers CSV et traitement des doublons
+
+Analyse exploratoire
+
+- Visualisation des distributions et corrélations
+
+- Identification des tendances et clusters
+
+Visualisation des résultats
+
+Dashboards interactifs Power BI pour explorer les insights clés
+
+Modélisation prédictive
+
+- Random Forest pour prédire la gravité des accidents
+
+- Évaluation des performances et interprétation des résultats
 
 
-Python : Gestion des données : nettoyage, normalisation, préparation des variables
+4- KPIs analysés
 
-Modélisation : Random Forest
+- Nombre d’accidents analysés
 
-Visualisation : Power BI
+- Facteurs clés identifiés
+
+- Précision du modèle Random Forest
+
+
+5- Aperçu — Notebook & Dashboard Power BI
+
+Notebook Python
+
+- Visualisation des corrélations et distributions
+
+- Modélisation Random Forest et évaluation
+
+Dashboard Power BI
+
+- Visualisation interactive des accidents par gravité, type de route et conditions
+
+- Exploration dynamique par région, année, météo et type d’usager
+
+- Identification des clusters géographiques et tendances critiques
+
+📌 Blandine Mahikiwè AGOMA - Projet Portfolio Data Analyst
