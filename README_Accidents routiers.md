@@ -46,6 +46,7 @@ Modélisation prédictive
 - Précision du modèle Random Forest
 
 
+
 5- Aperçu — Notebook & Dashboard Power BI
 
 Notebook Python
@@ -56,10 +57,21 @@ Notebook Python
 
 Dashboard Power BI
 
-- Visualisation interactive des accidents par gravité, type de route et conditions
+- Visualisation interactive temporelle des accidents (année, mois, semaine, jour)
 
-- Exploration dynamique par région, année, météo et type d’usager
+  ![Taux d'accidents](images/evolution temporelle.png)
+  
+- Visualisation interactive des accidents grave par type de collision, véhicule impliqué et équipement de sécurité
 
-- Identification des clusters géographiques et tendances critiques
+    ![Gravité](images/facteurs de gravité.png)
+
+- Exploration dynamique par gravité, type d'usagers et profil du conducteur
+
+  
+    ![Profil](images/usagers et profil conducteur.png)
+
+- Exploration interactive des accidents selon les facteurs environnementaux
+
+ ![Conditions](images/facteurs environnementaux.png)
 
 📌 Blandine Mahikiwè AGOMA - Projet Portfolio Data Analyst
