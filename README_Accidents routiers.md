@@ -53,7 +53,7 @@ Notebook Python
 
   [Voir le rapport complet](images/notebook python.pdf)
   
-  [![Aperçu PDF](images/aperçu.png)](images/notebook python.pdf)
+  [![Apercu PDF](images/apercu.png)](images/notebook python.pdf)
 
 
 - Modélisation Random Forest et évaluation
