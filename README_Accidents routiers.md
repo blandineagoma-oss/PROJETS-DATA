@@ -45,12 +45,13 @@ Modélisation prédictive
 
 - Précision du modèle Random Forest
 
-
 5- Aperçu — Notebook & Dashboard Power BI
 
 Notebook Python
 
 - Visualisation des corrélations et distributions
+
+  
 
 - Modélisation Random Forest et évaluation
 
