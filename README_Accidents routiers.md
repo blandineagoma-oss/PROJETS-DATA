@@ -59,19 +59,19 @@ Dashboard Power BI
 
 - Visualisation interactive temporelle des accidents (année, mois, semaine, jour)
 
-  ![Taux d'accidents](images/evolution temporelle.png)
+![Évolution temporelle](evolution_temporelle.png)
   
 - Visualisation interactive des accidents grave par type de collision, véhicule impliqué et équipement de sécurité
 
-    ![Gravité](images/facteurs de gravité.png)
+![Facteurs de gravité](facteurs_gravite.png)
 
 - Exploration dynamique par gravité, type d'usagers et profil du conducteur
 
   
-    ![Profil](images/usagers et profil conducteur.png)
+  ![Usagers et profil conducteur](usagers_profil_conducteur.png)
 
 - Exploration interactive des accidents selon les facteurs environnementaux
 
- ![Conditions](images/facteurs environnementaux.png)
+![Facteurs environnementaux](facteurs_environnementaux.png)
 
 📌 Blandine Mahikiwè AGOMA - Projet Portfolio Data Analyst
