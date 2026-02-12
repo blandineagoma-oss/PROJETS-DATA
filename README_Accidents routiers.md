@@ -56,19 +56,19 @@ Notebook Python
 
 Dashboard Power BI
 
-- Visualisation interactive temporelle des accidents (année, mois, semaine, jour)
+- Visualisation interactive de l’évolution temporelle des accidents (année, mois, semaine, jour)
   
 ![Évolution temporelle](evolution_temporelle.png)
   
-- Visualisation interactive des accidents grave par type de collision, véhicule impliqué et équipement de sécurité
+- Visualisation interactive des accidents graves selon le type de collision, le véhicule impliqué et les équipements de sécurité
   
 ![Facteurs de gravité](facteurs_gravite.png)
 
-- Exploration dynamique par gravité, type d'usagers et profil du conducteur
+- Exploration dynamique des accidents par niveau de gravité, type d’usagers et profil du conducteur
 
   ![Usagers et profil conducteur](usagers_profil_conducteur.png)
 
-- Exploration interactive des accidents selon les facteurs environnementaux
+- Exploration interactive des accidents en fonction des facteurs environnementaux
   
 ![Facteurs environnementaux](facteurs_environnementaux.png)
 
