@@ -2,31 +2,7 @@ Prédiction de la Gravité des Accidents Routiers
 
 1- Description
 
-Analyse d’un jeu de données public massif pour identifier les facteurs influençant la gravité des accidents et construire un modèle prédictif performant.
-
-2- Objectif du projet
-
-Chaque année, des milliers d’accidents surviennent sur les routes françaises, avec des conséquences humaines et matérielles parfois graves. 
-
-Malgré les efforts de prévention, certains facteurs (conditions météorologiques, qualité des infrastructures, comportements au volant) restent difficiles à anticiper.
-
-Ce projet s’inscrit dans une démarche d’analyse et de valorisation des données d’accidents routiers en France, à partir d’un jeu de données massif et riche contenant :
-
-- Caractéristiques des accidents
-
-- Conditions des lieux
-
-- Profils des usagers
-
-- Informations sur les véhicules impliqués
-
-Objectifs principaux
-
-- Donner du sens aux données brutes en les transformant en visualisations claires et indicateurs interprétables.
-
-- Identifier les facteurs clés influençant la gravité des accidents.
-
-- Cartographier les zones sensibles pour détecter des clusters d’accidents graves.
+Analyser des clusters d’accidents graves.
 
 - Permettre l’exploration interactive des données selon région, année, gravité ou conditions de conduite.
 
