@@ -55,9 +55,6 @@ Notebook Python
   
   [![Apercu PDF](images/apercu.png)](images/notebook python.pdf)
 
-
-- Modélisation Random Forest et évaluation
-
 Dashboard Power BI
 
 - Visualisation interactive de l’évolution temporelle des accidents (année, mois, semaine, jour)
