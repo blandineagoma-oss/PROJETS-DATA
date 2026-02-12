@@ -14,3 +14,4 @@ Ce projet vise à analyser la performance globale d’une organisation à traver
 ### 👥 Performance des équipes
 ![Performance équipes](images/performance_equipes.png)
 
+
