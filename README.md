@@ -88,7 +88,6 @@ Cette partie explore :
 
 ![Analyse des revenus](images/analyse_revenus.png)
 
-
 👥 Performance des équipes
 
 Cette vue permet de comparer :
