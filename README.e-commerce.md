@@ -42,7 +42,7 @@ Data Modeling
 
 - Synthèse générale
   
-![Synthèse générale](images/Vision globale.PNG)
+![Synthèse générale](images/Vision globale.PNG).
 
 - Analyse des Ventes
 
