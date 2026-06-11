@@ -39,8 +39,7 @@ Data Modeling
 6-  Dashboard Power BI
 
 - Vision Globale
-
-![Vision Globale](images/Vision globale.PNG)
+![Vision Globale](images/vision globale.PNG)
 
 - Analyse des Ventes
 
