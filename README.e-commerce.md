@@ -36,24 +36,23 @@ Data Modeling
 - Les promotions impactent fortement la rentabilité.
 - Les clients occasionnels dominent la base client.
 
-  ## Dashboard Commercial
-![Commercial](images/Vision globale.png)
+##  Dashboard - Vision Globale
 
-## Dashboard Ventes
+![Vision Globale](images/vision_globale.png)
 
-![Produits](images/Ventes.png)
+## Dashboard - Analyse des Ventes
 
-## Dashboard Produits
+![Analyse des Ventes](images/analyse_ventes.png)
 
-![Clients](images/Produits.png)
+## Dashboard - Analyse des Produits
 
+![Analyse des Produits](images/analyse_produits.png)
 
-## Dashboard Clients
+## Dashboard - Analyse des Clients
 
-![Clients](images/Clients.png)
+![Analyse des Clients](images/analyse_clients.png)
 
-## Dashboard Segmentation
+## Dashboard - Segmentation Clients
 
-
-![Clients](images/Segmentation.png)
+![Segmentation Clients](images/segmentation_clients.png)
 
