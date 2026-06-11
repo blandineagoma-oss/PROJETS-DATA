@@ -39,9 +39,10 @@ Data Modeling
 - Les clients occasionnels dominent la base client.
 
 6-  Dashboard Power BI
-  
-![Synthèse générale](images/Vision globale.PNG).
 
+  ![Synthèse générale](images/vision_globale.png)
+
+  
 - Analyse des Ventes
 
 ![Analyse des Ventes](images/Ventes.PNG)
