@@ -1,4 +1,6 @@
-# ecommerce-powerbi-dashboard
+## 📊 Power BI
+
+- [E-commerce Dashboard](./PowerBI_Ecommerce)
 
  1- Contexte
 
@@ -39,7 +41,7 @@ Data Modeling
 6-  Dashboard Power BI
 
 - Vision Globale
-![Vision Globale](images/vision globale.PNG)
+![Vision Globale](images/Vision globale.PNG)
 
 - Analyse des Ventes
 
@@ -51,7 +53,7 @@ Data Modeling
 
 - Analyse des Clients
 
-![Analyse des Clients](images/clients.PNG)
+![Analyse des Clients](images/Clients.PNG)
 
 - Segmentation Clients
 
