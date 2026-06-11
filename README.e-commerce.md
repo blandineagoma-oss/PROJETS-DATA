@@ -40,7 +40,7 @@ Data Modeling
 
 - Vision Globale
 
-![Vision Globale](images/Vision_globale.PNG)
+![Vision Globale](images/Vision globale.PNG)
 
 - Analyse des Ventes
 
