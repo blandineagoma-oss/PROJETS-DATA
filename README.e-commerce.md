@@ -40,6 +40,8 @@ Data Modeling
 
 6-  Dashboard Power BI
 
+- Vision globale
+
   ![Synthèse générale](images/vision_globale.png)
 
   
