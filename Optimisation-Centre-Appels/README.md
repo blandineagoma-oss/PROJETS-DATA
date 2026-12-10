@@ -71,7 +71,7 @@ Cette section fournit une synthèse des KPI principaux :
 
 •	indicateurs clés de performance
 
-![Vue globale](images/vue_globale.png)
+![Vue globale](Optimisation-Centre-Appels/vue_globale.png)
 
 
 💰 Analyse des revenus
@@ -84,7 +84,7 @@ Cette partie explore :
 
 •	les variations importantes
 
-![Analyse des revenus](images/analyse_revenus.png)
+![Analyse des revenus](Optimisation-Centre-Appels/analyse_revenus.png)
 
 👥 Performance des équipes
 
@@ -96,7 +96,7 @@ Cette vue permet de comparer :
 
 •	les axes d’amélioration
 
-![Performance équipes](images/performance_equipes.png)
+![Performance équipes](Optimisation-Centre-Appels/performance_equipes.png)
 
 6- Insights clés
 
