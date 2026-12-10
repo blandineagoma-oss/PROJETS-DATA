@@ -83,7 +83,8 @@ Cette partie explore :
 
 •	les variations importantes
 
-![Analyse des revenus](Optimisation-Centre-Appels/analyse_revenus.png)
+![Analyse des revenus](analyse_revenus.png)
+
 
 👥 Performance des équipes
 
