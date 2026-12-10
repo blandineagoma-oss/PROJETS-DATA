@@ -96,7 +96,8 @@ Cette vue permet de comparer :
 
 •	les axes d’amélioration
 
-![Performance équipes](../images/performance_equipes.
+![Performance équipes](performance_equipes.png)
+
 
 6- Insights clés
 
