@@ -73,7 +73,6 @@ Cette section fournit une synthèse des KPI principaux :
 
 ![Vue globale](Optimisation-Centre-Appels/vue_globale.png)
 
-
 💰 Analyse des revenus
 
 Cette partie explore :
